@@ -1,14 +1,34 @@
 import "./App.css";
 import ToDo from "./todo";
+import Actor from "./actor";
+import Singer from "./singer";
 
 function App() {
+ // const actors = ["ovi", "payel", "shuvo", "koyel", "riya", "sojib"];
+  let singer = [
+    { id: 1, name: "ovijit", age: 24 },
+    { id: 2, name: "shuvo", age: 18 },
+  ];
+
   return (
     <>
-  <h1>react js</h1>
-    <ToDo task='js coding' isDone={true}></ToDo>
+      <h3>react js</h3>
+      {
+        singer.map(singer=><Singer singer={singer}></Singer>)
+      }
+
+
+
+
+
+      {/* {actors.map((actor) => (
+        <Actor actor={actor}></Actor>
+      ))} */}
+
+      {/* <ToDo task='js coding' isDone={true}></ToDo>
     <ToDo task='react js' isDone=''></ToDo>
     <ToDo task='take a shawer' isDone=''></ToDo>
-      
+       */}
       {/* <Student name="payel" dept="js"></Student>
       <Student name="ovi" dept="css"></Student>
       <Ovi></Ovi>
@@ -28,7 +48,7 @@ function Student(love) {
 }
 
 // let { name, hi } = { name: "bangla", clg: "js" };
-function Nam({name, clg}) {
+function Nam({ name, clg }) {
   // console.log(Nam);
   return (
     <div className="Student">
